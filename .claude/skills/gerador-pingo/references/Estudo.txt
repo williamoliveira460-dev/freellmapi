@@ -1,0 +1,1072 @@
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Três formas de prender a atenção
+Referências visuais / 720 × 1280 / 30 fps / Formato 9:16
+
+Dança · 32,0 s
+
+Trem · 34,2 s
+
+Papel · 34,9 s
+
+67 palavras
+
+64 palavras
+
+79 palavras
+
+O QUE APROVEITAR NO EPISÓDIO 05
+
+Dança • O apresentador entra sobre a coreografia com
+“PARA, PARA!”. No episódio, a chegada do ônibus interrompe
+a explicação da cidade.
+Trem • O salto conecta dois veículos e muda o ponto de vista.
+O teto do carro dá ao espectador uma referência para
+acompanhar o pouso e a decolagem.
+Papel • A mudança de material faz parte da história. O
+comando que transforma prédios em árvores mostra o
+resultado da criação antes de o mascote desaparecer.
+
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+01
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Dança / Cor, luz e textura
+207201.mp4 • Quadro 0 • Ampliação de 4×
+
+Lâmpada #E9D2BF · Cabelo #2273B7 · Piso #740D3F · Pele #D88D5F
+
+O azul à direita do cabelo e o rosa à esquerda destacam a silhueta. A
+luz quente se concentra no rosto. Os reflexos do piso acompanham as
+juntas e sugerem um acabamento molhado.
+RITMO VISUAL APROXIMADO
+
+0–3 s • Dança. 3–6 s • Interrupção. 6–15 s • Pergunta e humor.
+15–21 s • Demonstração. 21–30 s • Convite. 30–32 s • Retorno à
+dança.
+
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+02
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Trem / Cor, luz e textura
+207203.mp4 • Quadro 0 • Ampliação de 4×
+
+Céu #F8B293 · Boné #2C51DB · Madeira ao sol #DA6E2D · Madeira na
+sombra #672B13
+
+A sombra se estende para a base da imagem. Os veios continuam
+visíveis sob a sombra. A borda branca do boné pode fazer parte do
+desenho. A fumaça suave contrasta com a textura do vagão.
+RITMO VISUAL APROXIMADO
+
+0–5 s • Apresentação. 5–7 s • Túnel. 7–15 s • Salto e carro. 15–19 s •
+Código. 19–25 s • Voo e noite. 25–29 s • Ensino. 29–34,2 s • Convite
+e ponte.
+
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+03
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Papel / Cor, luz e textura
+207209.mp4 • Quadro 0 • Ampliação de 4×
+
+Centro #EDDAC5 · Canto #B3A28F · Boné #164BD0 · Camiseta
+#F75630
+
+A folha é clara no centro e escurece nas bordas. A copa tem riscos de
+lápis sobre o verde. O sol desenhado não permite localizar uma fonte
+de luz física. O brilho dos olhos é um detalhe gráfico.
+RITMO VISUAL APROXIMADO
+
+0–7 s • Borracha. 7–10 s • Transformação. 10–15 s • Resultados na
+tela. 15–21 s • Código. 21–29 s • Convite. 29–34,9 s • Revelação e
+volta ao papel.
+
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+04
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Do estudo à animação
+Parâmetros para testes de produção / Mascote oficial
+
+MATERIAIS
+
+Use estes valores como ponto de partida em um material
+fisicamente baseado. A rugosidade vai de 0 a 1. Quanto menor,
+mais concentrados os reflexos. Para estes testes, use metalicidade
+0.
+Cabelo polido
+
+0,18
+
+Pele acetinada
+
+0,45
+
+Roupa
+
+0,60
+
+Piso molhado
+
+0,12
+
+Madeira
+
+0,55
+
+Papel fosco
+
+0,90
+
+LUZ E ACABAMENTO
+
+Teste uma luz principal quente a 45°, preenchimento suave e luz
+azul de recorte. Use sombras de contato sob os pés, brilho
+moderado nas fontes luminosas e desfoque leve no fundo.
+As cores das páginas anteriores são médias de 7 × 7 pixels do quadro
+inicial. Compressão e iluminação influenciam a cor observada. Os
+parâmetros de material são sugestões.
+LEGENDAS E RITMO
+
+Uma palavra por vez, em caixa alta com contorno preto. Branco
+para a frase e amarelo para ênfase. Densidade visual média em
+palavras por minuto • Dança 126, Trem 112, Papel 136.
+
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+05
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Dança / Legendas visíveis
+207201.mp4 • Palavra por palavra • Parte 1 de 3
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:00,000
+00:00,833
+00:01,167
+00:01,967
+00:02,300
+00:02,567
+00:03,300
+00:03,800
+00:04,467
+00:05,367
+00:05,600
+00:05,800
+00:05,867
+00:06,133
+00:06,433
+00:06,833
+00:07,233
+00:07,500
+00:08,100
+00:08,367
+00:08,967
+00:09,133
+00:09,267
+00:09,567
+00:09,833
+
+00:00,833
+00:01,167
+00:01,967
+00:02,300
+00:02,567
+00:03,300
+00:03,800
+00:04,467
+00:05,367
+00:05,600
+00:05,800
+00:05,867
+00:06,133
+00:06,433
+00:06,833
+00:07,233
+00:07,500
+00:08,100
+00:08,367
+00:08,967
+00:09,133
+00:09,267
+00:09,567
+00:09,833
+00:10,100
+
+[Sem legenda]
+NESSA
+CIDADE
+TODO
+MUNDO
+DANÇA...
+PARA,
+PARA!
+[Sem legenda]
+VOCÊ
+JÁ
+VIU
+ESSES
+VÍDEOS
+PEGANDO
+MILHÕES
+DE
+VIEWS?
+O
+ENGRAÇADO
+É
+QUE
+NINGUÉM
+TE
+CONTA
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+06
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Dança / Legendas visíveis
+207201.mp4 • Palavra por palavra • Parte 2 de 3
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:10,100
+00:10,367
+00:10,567
+00:11,167
+00:11,600
+00:11,767
+00:11,900
+00:12,733
+00:13,767
+00:14,200
+00:14,600
+00:15,467
+00:15,633
+00:15,967
+00:16,233
+00:16,467
+00:16,700
+00:16,900
+00:17,067
+00:17,267
+00:17,767
+00:17,967
+00:18,267
+00:18,533
+00:18,867
+
+00:10,367
+00:10,567
+00:11,167
+00:11,600
+00:11,767
+00:11,900
+00:12,733
+00:13,767
+00:14,200
+00:14,600
+00:15,467
+00:15,633
+00:15,967
+00:16,233
+00:16,467
+00:16,700
+00:16,900
+00:17,067
+00:17,267
+00:17,767
+00:17,967
+00:18,267
+00:18,533
+00:18,867
+00:19,067
+
+COMO
+É
+FEITO.
+EI,
+EU
+TÔ
+NARRANDO!
+[Sem legenda]
+É
+TUDO
+CÓDIGO.
+[Sem legenda]
+ABRE
+NO
+CLAUDE
+A
+PASTA
+QUE
+EU
+CRIEI,
+COLA
+O
+PROMPT,
+E
+ELE
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+07
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Dança / Legendas visíveis
+207201.mp4 • Palavra por palavra • Parte 3 de 3
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:19,067
+00:19,233
+00:19,467
+00:19,667
+00:19,967
+00:20,833
+00:21,100
+00:21,600
+00:22,233
+00:22,967
+00:23,233
+00:23,400
+00:23,500
+00:23,700
+00:24,333
+00:24,967
+00:25,300
+00:26,067
+00:26,400
+00:26,667
+00:27,333
+00:28,100
+00:28,567
+00:28,967
+00:29,767
+
+00:19,233
+00:19,467
+00:19,667
+00:19,967
+00:20,833
+00:21,100
+00:21,600
+00:22,233
+00:22,967
+00:23,233
+00:23,400
+00:23,500
+00:23,700
+00:24,333
+00:24,967
+00:25,300
+00:26,067
+00:26,400
+00:26,667
+00:27,333
+00:28,100
+00:28,567
+00:28,967
+00:29,767
+00:32,000
+
+TE
+AJUDA
+NO
+VÍDEO
+INTEIRO.
+[Sem legenda]
+QUER?
+COMENTA
+AULA,
+E
+TEM
+QUE
+ME
+SEGUIR.
+[Sem legenda]
+NESSA
+CIDADE,
+TODO
+MUNDO
+COMENTOU
+AULA.
+[Sem legenda]
+MENOS
+VOCÊ.
+[Sem legenda]
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+08
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Trem / Legendas visíveis
+207203.mp4 • Palavra por palavra • Parte 1 de 3
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:00,000
+00:00,100
+00:00,467
+00:00,900
+00:01,300
+00:01,567
+00:02,400
+00:02,533
+00:02,700
+00:03,200
+00:03,567
+00:04,700
+00:04,767
+00:05,733
+00:06,167
+00:07,000
+00:07,833
+00:07,933
+00:08,167
+00:08,467
+00:09,167
+00:09,600
+00:09,900
+00:10,267
+00:10,867
+00:11,367
+
+00:00,100
+00:00,467
+00:00,900
+00:01,300
+00:01,567
+00:02,400
+00:02,533
+00:02,700
+00:03,200
+00:03,567
+00:04,700
+00:04,767
+00:05,733
+00:06,167
+00:07,000
+00:07,833
+00:07,933
+00:08,167
+00:08,467
+00:09,167
+00:09,600
+00:09,900
+00:10,267
+00:10,867
+00:11,367
+00:11,900
+
+[Sem legenda]
+TODO
+MUNDO
+POSTA
+VÍDEO
+ASSIM.
+[Sem legenda]
+AGORA
+PERGUNTA
+QUEM
+ENSINA!
+[Sem legenda]
+ABAIXA!
+[Sem legenda]
+TREM,
+CARRO,
+[Sem legenda]
+SALTO
+NO
+AR...
+PARECE
+COISA
+DE
+ESTÚDIO,
+NÉ?
+[Sem legenda]
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+09
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Trem / Legendas visíveis
+207203.mp4 • Palavra por palavra • Parte 2 de 3
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:11,900
+00:12,167
+00:12,400
+00:12,800
+00:13,000
+00:14,133
+00:14,500
+00:14,700
+00:15,067
+00:16,067
+00:16,267
+00:16,500
+00:16,767
+00:17,400
+00:18,400
+00:18,900
+00:19,033
+00:19,233
+00:19,367
+00:19,600
+00:20,400
+00:20,433
+00:20,833
+00:21,800
+00:21,900
+00:22,100
+
+00:12,167
+00:12,400
+00:12,800
+00:13,000
+00:14,133
+00:14,500
+00:14,700
+00:15,067
+00:16,067
+00:16,267
+00:16,500
+00:16,767
+00:17,400
+00:18,400
+00:18,900
+00:19,033
+00:19,233
+00:19,367
+00:19,600
+00:20,400
+00:20,433
+00:20,833
+00:21,800
+00:21,900
+00:22,100
+00:22,900
+
+SÓ
+QUE
+NÃO
+TEM
+ESTÚDIO.
+ISSO
+AQUI
+É
+CÓDIGO,
+[Sem legenda]
+FEITO
+COM
+INTELIGÊNCIA
+ARTIFICIAL.
+[Sem legenda]
+QUER
+QUE
+O
+CARRO
+VOE?
+[Sem legenda]
+ELE
+VOA.
+[Sem legenda]
+QUER
+NOITE?
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+10
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Trem / Legendas visíveis
+207203.mp4 • Palavra por palavra • Parte 3 de 3
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:22,900
+00:23,067
+00:24,300
+00:24,500
+00:24,733
+00:24,900
+00:25,200
+00:25,433
+00:25,667
+00:26,233
+00:26,433
+00:26,900
+00:27,500
+00:27,900
+00:28,200
+00:28,400
+00:28,833
+00:30,133
+00:31,033
+00:31,300
+00:31,733
+00:32,467
+00:32,733
+00:32,800
+00:33,067
+00:33,900
+
+00:23,067
+00:24,300
+00:24,500
+00:24,733
+00:24,900
+00:25,200
+00:25,433
+00:25,667
+00:26,233
+00:26,433
+00:26,900
+00:27,500
+00:27,900
+00:28,200
+00:28,400
+00:28,833
+00:30,133
+00:31,033
+00:31,300
+00:31,733
+00:32,467
+00:32,733
+00:32,800
+00:33,067
+00:33,900
+00:34,200
+
+[Sem legenda]
+ANOITECEU.
+[Sem legenda]
+E
+EU
+TE
+ENSINO
+A
+FAZER,
+DO
+PRIMEIRO
+COMANDO
+ATÉ
+O
+VÍDEO
+PRONTO.
+COMENTA
+AULA.
+[Sem legenda]
+E
+SEGURA,
+QUE
+A
+PONTE
+ACABOU!
+[Sem legenda]
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+11
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Papel / Legendas visíveis
+207209.mp4 • Palavra por palavra • Parte 1 de 4
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:00,000
+00:00,233
+00:00,567
+00:00,767
+00:00,900
+00:01,400
+00:01,567
+00:01,733
+00:01,833
+00:02,100
+00:02,300
+00:02,733
+00:03,000
+00:03,567
+00:04,067
+00:04,667
+00:04,967
+00:05,133
+00:05,333
+00:05,567
+00:06,367
+00:06,867
+
+00:00,233
+00:00,567
+00:00,767
+00:00,900
+00:01,400
+00:01,567
+00:01,733
+00:01,833
+00:02,100
+00:02,300
+00:02,733
+00:03,000
+00:03,567
+00:04,067
+00:04,667
+00:04,967
+00:05,133
+00:05,333
+00:05,567
+00:06,367
+00:06,867
+00:07,100
+
+[Sem legenda]
+ESSE
+É
+O
+BONÉ.
+ELE
+SÓ
+TEM
+MAIS
+TRÊS
+SEGUNDOS
+DE
+VIDA.
+NÃO,
+NÃO!
+JÁ
+DEU
+DE
+VÍDEO
+2D.
+AGORA
+A
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+12
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Papel / Legendas visíveis
+207209.mp4 • Palavra por palavra • Parte 2 de 4
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:07,100
+00:07,300
+00:07,500
+00:08,733
+00:09,600
+00:10,067
+00:10,167
+00:10,367
+00:10,733
+00:11,200
+00:11,467
+00:12,133
+00:14,600
+00:14,767
+00:15,067
+00:15,400
+00:16,200
+00:17,067
+00:17,267
+00:17,567
+00:17,733
+00:17,900
+
+00:07,300
+00:07,500
+00:08,733
+00:09,600
+00:10,067
+00:10,167
+00:10,367
+00:10,733
+00:11,200
+00:11,467
+00:12,133
+00:14,600
+00:14,767
+00:15,067
+00:15,400
+00:16,200
+00:17,067
+00:17,267
+00:17,567
+00:17,733
+00:17,900
+00:18,100
+
+MODA
+É
+3D!
+[Sem legenda]
+VÍDEO
+ASSIM
+TÁ
+PEGANDO
+MILHÕES
+DE
+VIEWS,
+[Sem legenda]
+E
+É
+TUDO
+CÓDIGO.
+[Sem legenda]
+COM
+A
+SKILL
+QUE
+EU
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+13
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Papel / Legendas visíveis
+207209.mp4 • Palavra por palavra • Parte 3 de 4
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:18,100
+00:18,600
+00:18,700
+00:18,867
+00:19,167
+00:19,567
+00:20,167
+00:20,667
+00:20,867
+00:21,600
+00:22,000
+00:22,600
+00:23,267
+00:24,033
+00:24,900
+00:25,233
+00:25,367
+00:25,533
+00:25,700
+00:26,233
+00:26,333
+00:26,567
+
+00:18,600
+00:18,700
+00:18,867
+00:19,167
+00:19,567
+00:20,167
+00:20,667
+00:20,867
+00:21,600
+00:22,000
+00:22,600
+00:23,267
+00:24,033
+00:24,900
+00:25,233
+00:25,367
+00:25,533
+00:25,700
+00:26,233
+00:26,333
+00:26,567
+00:26,733
+
+CRIEI,
+DÁ
+PRA
+FAZER
+VÍDEO
+3D
+DIRETO
+NO
+CLAUDE.
+[Sem legenda]
+QUER?
+COMENTA
+AULA.
+[Sem legenda]
+MAS
+TEM
+QUE
+ME
+SEGUIR,
+QUE
+EU
+SÓ
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+14
+
+VÍDEOS SEM GRAVAR / ESTUDO
+
+Papel / Legendas visíveis
+207209.mp4 • Palavra por palavra • Parte 4 de 4
+INÍCIO
+
+FIM
+
+TEXTO NA TELA
+
+00:26,733
+00:27,000
+00:27,200
+00:27,367
+00:27,667
+00:28,233
+00:28,633
+00:29,700
+00:29,833
+00:30,100
+00:30,200
+00:30,433
+00:30,633
+00:31,167
+00:32,033
+00:32,067
+00:32,367
+00:32,467
+00:32,700
+00:33,000
+00:33,700
+00:34,000
+
+00:27,000
+00:27,200
+00:27,367
+00:27,667
+00:28,233
+00:28,633
+00:29,700
+00:29,833
+00:30,100
+00:30,200
+00:30,433
+00:30,633
+00:31,167
+00:32,033
+00:32,067
+00:32,367
+00:32,467
+00:32,700
+00:33,000
+00:33,700
+00:34,000
+00:34,900
+
+MANDO
+PRA
+QUEM
+ME
+SEGUE.
+[Sem legenda]
+PERAÍ...
+[Sem legenda]
+POR
+QUE
+SÓ
+EU
+CONTINUO
+2D?
+[Sem legenda]
+PORQUE
+OS
+SEUS
+TRÊS
+SEGUNDOS
+JÁ
+ACABARAM.
+
+Tempos em minutos, segundos e milissegundos. O fim indica o primeiro quadro
+sem aquela palavra. [Sem legenda] marca uma lacuna visual. Não foi usado áudio.
+Placas e botões foram excluídos.
+EP. 05 / O VÍDEO QUE SE CRIOU SOZINHO
+
+15
+
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gerador Pingo"
+  short_description: "Animação 3D vertical, roteiro, câmera e voz do Pingo"
+  default_prompt: "Use $gerador-pingo para criar um episódio vertical com o Pingo, dividir o roteiro em planos e mostrar o primeiro quadro."

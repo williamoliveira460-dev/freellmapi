@@ -1,0 +1,11 @@
+PINGO • Biblioteca 01
+Abra Estudio.html em um navegador com WebGL. Funciona offline.
+Combine movimento, expressão e câmera. Para a cena inicial escolha Flutuar, Surpreso e Abertura 3 s.
+Arraste a imagem para girar. Use a roda do mouse para ajustar a distância. Pause para ajustar poses. D e E correspondem aos lados do personagem.
+Foto PNG salva a área 3D transparente no tamanho da janela de visualização. Baixar GLB salva o ciclo inteiro selecionado com expressão e ajustes, sem câmera nem luzes.
+Pingo.glb reúne nove movimentos com a expressão Curioso. Importe como glTF 2.0 no Blender a 30 fps. Use as trilhas de animação não linear (NLA) por objeto. Os ciclos são locais. Anime a posição do grupo Pingo para percorrer a cena. A hierarquia usa peças rígidas com pivôs. As poses extremas podem causar interseções.
+Duração em quadros a 30 fps
+Respirar 90 • Flutuar 90 • Andar 36 • Correr 18 • Saltar 36 • Acenar 60 • Apontar 60 • Digitar 30 • Desviar 45
+Falando movimenta a boca em ritmo genérico. Ajuste a sincronia conforme a voz definitiva.
+Referencia.png contém a arte conceitual. Previa.png mostra o modelo atual.
+Fontes em src. Three.js 0.160.0 e GLTFExporter, licença inclusa. Para recompilar, instale three@0.160.0 e esbuild na pasta que contém Pingo e execute python build.py nessa pasta.

@@ -1,0 +1,9 @@
+Copie este diretório para uma nova pasta e inclua references/episodio05.js como film.js.
+Em Linux com Python 3, npm e FFmpeg execute na nova pasta
+npm install
+python -m pip install playwright
+python -m playwright install chromium
+python shoot.py 0 71 359 538 839
+Para renderizar o episódio inteiro, execute python shoot.py sem argumentos, depois
+ffmpeg -framerate 24 -i frames/%03d.jpg -c:v libx264 -pix_fmt yuv420p -movflags +faststart filme.mp4
+Esta cópia gera as imagens sem narração. A biblioteca completa traz o áudio e as legendas.
