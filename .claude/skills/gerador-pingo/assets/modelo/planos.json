@@ -1,0 +1,8 @@
+{
+  "titulo": "Pingo em cena",
+  "fps": 24,
+  "planos": [
+    {"quadros": 72, "movimento":"Flutuar", "expressao":"Curioso", "camera":"Abertura 3 s", "fundo":"#ffffff", "controles":{"x":25}},
+    {"quadros": 48, "movimento":"Acenar", "expressao":"Feliz", "camera":"Corpo inteiro", "fundo":"#e2f8ff", "zoom":1.14}
+  ]
+}
